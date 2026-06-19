@@ -1,0 +1,27 @@
+{
+  "name": "node-mqtt-pubsub",
+  "version": "1.0.0",
+  "description": "Node.js MQTT publish/subscribe program with sensor messages, LED commands and Mosquitto support.",
+  "main": "src/publisher.js",
+  "scripts": {
+    "publish:sensor": "node src/publisher.js",
+    "subscriber:led": "node src/ledSubscriber.js",
+    "led:on": "node src/ledCommand.js on",
+    "led:off": "node src/ledCommand.js off",
+    "broker:up": "docker compose up -d mosquitto",
+    "broker:down": "docker compose down"
+  },
+  "keywords": [
+    "mqtt",
+    "nodejs",
+    "mosquitto",
+    "publish-subscribe",
+    "iot"
+  ],
+  "author": "HAMAILI Ahmed-IMAD",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mqtt": "^5.10.3"
+  }
+}
